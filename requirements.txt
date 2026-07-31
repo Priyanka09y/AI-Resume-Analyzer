@@ -1,0 +1,8 @@
+streamlit
+pypdf
+spacy
+scikit-learn
+google-generativeai
+python-dotenv
+pdfplumber
+fpdf2
